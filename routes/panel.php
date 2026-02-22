@@ -2,7 +2,7 @@
 
 <?php
 
-use App\Http\Controllers\Panel\FileController;
+use App\Http\Controllers\Admin\FileController;
 use Illuminate\Support\Facades\Route;
 
 ////////////////////file//////////////////////////////////////
